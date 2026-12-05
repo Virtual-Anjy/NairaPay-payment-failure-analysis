@@ -45,8 +45,7 @@ Transaction volume grew over the six months from June to November 2026, yet net 
 ## 4. Dashboard
 
 | Executive Overview | Merchant Risk & Operations |
-|---|---|
-| ![Page 1](NairaPay Executive Overview.png) | ![Page 2](images/page2_merchant_risk.png) |
+| ![Page 1](NairaPay%20Executive%20Overview%20.png) | ![Page 2](Merchant%20Risk%20and%20Operations.png) |
 
 Page 1 shows six KPI cards, success rate by channel, monthly GTV against technical failure rate, and a system-versus-user error split. Page 2 has a failure-rate heatmap by day and hour, a table of the top 10 at-risk Enterprise merchants, and slicers for state, industry and channel.
 
