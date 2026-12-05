@@ -65,14 +65,15 @@ Three related tables:
 
 ## 6. Repository contents
 
-```
-data/        nairapay.db and CSV exports
-sql/         analysis.sql (Q1-Q5, commented)
-dashboard/   nairapay_dashboard.pbix
-images/      dashboard screenshots
-generate_nairapay_data.py
-findings.md
-```
+| File | Description |
+|---|---|
+| `generate_nairapay_data.py` | Generates the synthetic dataset |
+| `nairapay.db` | SQLite database |
+| `merchants.csv`, `transactions.csv`, `merchant_support_tickets.csv` | CSV exports of the three tables |
+| `analysis.sql` | The five analysis queries, commented |
+| `findings.md` | Plain-English findings |
+| `nairapay_dashboard.pbix` | Power BI dashboard (two pages) |
+| Two `.png` files | Dashboard screenshots |
 
 ## 7. Reproduce it
 
@@ -81,7 +82,7 @@ python -m pip install numpy pandas
 python generate_nairapay_data.py
 ```
 
-Open `nairapay.db` in any SQLite client and run `sql/analysis.sql`. To rebuild the dashboard, load the three CSVs into Power BI and relate `merchants[merchant_id]` to the other two tables.
+Open `nairapay.db` in any SQLite client and run `analysis.sql`. To rebuild the dashboard, load the three CSVs into Power BI and relate `merchants[merchant_id]` to the other two tables.
 
 ## 8. Limitations
 
